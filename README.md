@@ -4,6 +4,8 @@
 
 Final project, Python for Data Science (instructor: Mathurin Massias). Gaspard Ceccato & Maxime Arbey.
 
+📄 **Full report: [Churn_Prediction_Final_Report.pdf](Churn_Prediction_Final_Report.pdf)**. This README summarises it.
+
 ## Results at a glance
 
 | | |
@@ -24,6 +26,7 @@ Final project, Python for Data Science (instructor: Mathurin Massias). Gaspard C
 ```
 ├── Kaggle_Final_Version.ipynb       final version
 ├── Kaggle_exploration_Maxime.ipynb  exploration
+├── Churn_Prediction_Final_Report.pdf  final report
 ├── data/                            train.parquet and test.parquet (not on GitHub, see below)
 ├── predictions/                     Kaggle submission files (CSV)
 ├── graphiques/                      correlation matrix, permutation importance
